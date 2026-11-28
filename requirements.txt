@@ -1,0 +1,18 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  requirements.txt  —  Python dependencies for dhan_strategy_1
+#
+#  Install:  pip install -r requirements.txt
+#  Or with venv:
+#    python -m venv venv
+#    venv\Scripts\activate
+#    pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+dhanhq==2.0.2
+pyotp
+requests
+pandas
+numpy
+websocket-client
+python-dotenv
+
